@@ -23,8 +23,8 @@ export default function RootLayout({
   return (
     <html lang="es" className={`${inter.variable} ${roboto_mono.variable} antialiased`} suppressHydrationWarning>
       <head>
-        <title>Mi Rutina de Gimnasio</title>
-        <meta name="description" content="Aplicación para seguir tu rutina de gimnasio y marcar el progreso" />
+        <title>Rutina de gimnasio de Juancito</title>
+        <meta name="description" content="Aplicación para seguir rutina de gimnasio y marcar el progreso" />
         <meta name="generator" content="v0.dev" />
       </head>
       <body className="font-sans">

@@ -1,0 +1,187 @@
+{
+  "calentamiento_pre_gimnasio": {
+    "movilidad_dinamica": [
+      {
+        "ejercicio": "Rotaciones de hombros",
+        "series": 1,
+        "repeticiones": 10,
+        "lado": "adelante y atrás",
+        "ejemplo": ""
+      },
+      { "ejercicio": "Rotaciones de codo y muñeca", "series": 1, "repeticiones": 10, "lado": "ambos", "ejemplo": "" },
+      { "ejercicio": "Aperturas de pecho", "series": 1, "repeticiones": 12, "ejemplo": "" },
+      { "ejercicio": "Rotaciones de tronco", "series": 1, "repeticiones": 12, "ejemplo": "" },
+      {
+        "ejercicio": "Cat-Cow",
+        "series": 1,
+        "repeticiones": 10,
+        "ejemplo": "https://www.youtube.com/watch?v=K9bK0BwKFjs"
+      }
+    ],
+    "activacion_especifica": [
+      { "ejercicio": "Face pulls con banda", "series": 2, "repeticiones": 15, "ejemplo": "" },
+      { "ejercicio": "Press militar con banda", "series": 1, "repeticiones": 12, "ejemplo": "" },
+      { "ejercicio": "Remo con banda", "series": 1, "repeticiones": 12, "ejemplo": "" },
+      { "ejercicio": "Push-ups explosivos (si es día de pecho)", "series": 1, "repeticiones": 8, "ejemplo": "" },
+      { "ejercicio": "Dominadas asistidas (si es día de espalda)", "series": 1, "repeticiones": 5, "ejemplo": "" }
+    ],
+    "series_aproximacion": [
+      { "peso": "40-50% del peso de trabajo", "repeticiones": 10 },
+      { "peso": "70-80% del peso de trabajo", "repeticiones": 5 }
+    ]
+  },
+  "rutina_fuerza": {
+    "martes": [
+      {
+        "ejercicio": "Press banca plano con barra",
+        "series": 4,
+        "repeticiones": "6-8",
+        "peso_inicial": "50-60% 1RM (35-50 kg)",
+        "progresion": "+2.5 kg cada 2 semanas",
+        "ejemplo": "https://www.youtube.com/shorts/HzkHpIIo4IA"
+      },
+      {
+        "ejercicio": "Press inclinado con mancuernas",
+        "series": 3,
+        "repeticiones": "8-10",
+        "peso_inicial": "14-18 kg c/u",
+        "progresion": "+2 kg c/u cada 3 semanas",
+        "ejemplo": ""
+      },
+      {
+        "ejercicio": "Fondos en paralelas",
+        "series": 3,
+        "repeticiones": "8-12",
+        "peso_inicial": "peso corporal",
+        "progresion": "sumar 5 kg si haces +12 reps",
+        "ejemplo": ""
+      },
+      {
+        "ejercicio": "Elevaciones laterales",
+        "series": 3,
+        "repeticiones": "12-15",
+        "peso_inicial": "6-8 kg",
+        "progresion": "subir solo con técnica perfecta",
+        "ejemplo": ""
+      },
+      {
+        "ejercicio": "Press militar (barra o mancuernas)",
+        "series": 3,
+        "repeticiones": "6-8",
+        "peso_inicial": "20-30 kg",
+        "progresion": "+2.5 kg cada 3 semanas",
+        "ejemplo": ""
+      },
+      {
+        "ejercicio": "Extensión de tríceps en cuerda",
+        "series": 3,
+        "repeticiones": "12-15",
+        "peso_inicial": "moderado",
+        "progresion": "subir cuando completes 15 reps fácil",
+        "ejemplo": ""
+      }
+    ],
+    "viernes": [
+      {
+        "ejercicio": "Dominadas pronas",
+        "series": 4,
+        "repeticiones": "6-10",
+        "peso_inicial": "peso corporal o asistencia",
+        "progresion": "sumar peso o reducir asistencia",
+        "ejemplo": ""
+      },
+      {
+        "ejercicio": "Remo con barra",
+        "series": 4,
+        "repeticiones": "6-8",
+        "peso_inicial": "35-45 kg",
+        "progresion": "+2.5 kg cada 2 semanas",
+        "ejemplo": ""
+      },
+      {
+        "ejercicio": "Remo mancuerna a una mano",
+        "series": 3,
+        "repeticiones": "8-10",
+        "peso_inicial": "20-24 kg",
+        "progresion": "+2 kg cada 3 semanas",
+        "ejemplo": ""
+      },
+      {
+        "ejercicio": "Curl bíceps barra recta",
+        "series": 3,
+        "repeticiones": "8-12",
+        "peso_inicial": "20-25 kg",
+        "progresion": "+2.5 kg cada 3 semanas",
+        "ejemplo": ""
+      },
+      {
+        "ejercicio": "Curl martillo",
+        "series": 3,
+        "repeticiones": "10-12",
+        "peso_inicial": "10-12 kg c/u",
+        "progresion": "+2 kg cada 3 semanas",
+        "ejemplo": ""
+      },
+      { "ejercicio": "Plancha frontal", "series": 3, "duracion": "30-45 seg", "ejemplo": "" },
+      { "ejercicio": "Plancha lateral", "series": 3, "duracion": "30 seg por lado", "ejemplo": "" }
+    ],
+    "sabado": [
+      {
+        "ejercicio": "Press banca plano o inclinado",
+        "series": 4,
+        "repeticiones": "6-8",
+        "peso_inicial": "igual que martes",
+        "progresion": "igual que martes",
+        "ejemplo": ""
+      },
+      {
+        "ejercicio": "Dominadas neutras o jalón neutro",
+        "series": 4,
+        "repeticiones": "8-10",
+        "peso_inicial": "jalón: 45-55 kg",
+        "progresion": "sumar peso progresivo",
+        "ejemplo": ""
+      },
+      {
+        "ejercicio": "Press militar",
+        "series": 3,
+        "repeticiones": "8-10",
+        "peso_inicial": "20-30 kg",
+        "progresion": "+2.5 kg cada 3 semanas",
+        "ejemplo": ""
+      },
+      {
+        "ejercicio": "Remo mancuerna",
+        "series": 3,
+        "repeticiones": "8-10",
+        "peso_inicial": "20-24 kg",
+        "progresion": "+2 kg cada 3 semanas",
+        "ejemplo": ""
+      },
+      {
+        "ejercicio": "Peso muerto rumano",
+        "series": 3,
+        "repeticiones": "8-10",
+        "peso_inicial": "40-50 kg",
+        "progresion": "+2.5-5 kg cada 3 semanas",
+        "ejemplo": ""
+      },
+      {
+        "ejercicio": "Sentadillas búlgaras",
+        "series": 3,
+        "repeticiones": "10-12 por pierna",
+        "peso_inicial": "8-10 kg c/u",
+        "progresion": "+2 kg cada 3 semanas",
+        "ejemplo": ""
+      },
+      {
+        "ejercicio": "Face pull",
+        "series": 3,
+        "repeticiones": "12-15",
+        "peso_inicial": "moderado",
+        "progresion": "subir cuando completes 15 reps fácil",
+        "ejemplo": ""
+      }
+    ]
+  }
+}
